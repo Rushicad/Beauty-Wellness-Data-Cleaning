@@ -1,0 +1,28 @@
+BEAUTY & WELLNESS – CLEANING LOG
+================================
+Rows before cleaning: 8
+Exact duplicate rows removed: 1
+Rows after cleaning: 7
+Invalid price flags: 1
+Invalid rating flags: 2
+Unusual duration flags: 1
+Price IQR outlier flags: 1
+
+Missing values after cleaning:
+- appointment_id: 0
+- date: 1
+- service: 0
+- price: 1
+- duration_min: 1
+- rating: 0
+- customer_id: 0
+- invalid_price_flag: 0
+- invalid_rating_flag: 0
+- unusual_duration_flag: 0
+- price_iqr_outlier_flag: 0
+
+Notes:
+- Sample data and validation limits are illustrative.
+- Price outliers are flagged, not automatically removed.
+- Missing dates and prices are retained as missing for investigation.
+- Rating median imputation should be justified for the real dataset.

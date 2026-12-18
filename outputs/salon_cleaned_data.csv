@@ -1,0 +1,8 @@
+appointment_id,date,service,price,duration_min,rating,customer_id,invalid_price_flag,invalid_rating_flag,unusual_duration_flag,price_iqr_outlier_flag
+A101,2026-11-01,Haircut,500.0,45.0,5.0,C01,False,False,False,False
+A102,2026-11-01,Facial,800.0,60.0,4.0,C02,False,True,False,False
+A103,2026-11-02,Facial,800.0,60.0,4.0,C03,False,False,False,False
+A104,2026-11-03,Hair Spa,1200.0,90.0,5.0,Unknown,False,False,False,False
+A105,2026-11-04,Manicure,,40.0,3.0,C05,True,False,False,True
+A106,,Pedicure,650.0,55.0,4.0,C06,False,True,False,False
+A107,2026-11-05,Haircut,500.0,,4.0,C07,False,False,True,False

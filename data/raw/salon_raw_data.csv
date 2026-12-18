@@ -1,0 +1,9 @@
+appointment_id,date,service,price,duration_min,rating,customer_id
+A101,2026-11-01,Hair Cut,500,45,5.0,C01
+A102,01/11/2026, facial ,800,60,,C02
+A103,2026-11-02,FACIAL,800,60,4.0,C03
+A103,2026-11-02,FACIAL,800,60,4.0,C03
+A104,2026/11/03,Hair spa,1200,90,5.0,
+A105,2026-11-04,Manicure,-200,40,3.0,C05
+A106,not available,Pedicure,650,55,6.0,C06
+A107,2026-11-05,hair cut,500,450,4.0,C07
