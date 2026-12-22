@@ -1,0 +1,12 @@
+,dtype,missing_count,missing_percent,unique_values
+appointment_id,str,0,0.0,600
+customer_id,str,0,0.0,175
+visit_date,datetime64[us],0,0.0,301
+service,str,0,0.0,5
+duration_minutes,int64,0,0.0,5
+membership,str,0,0.0,3
+customer_age,int64,0,0.0,48
+booking_channel,str,6,1.0,4
+discount_rate,float64,0,0.0,144
+amount_paid,float64,0,0.0,598
+satisfaction_score,float64,6,1.0,28
